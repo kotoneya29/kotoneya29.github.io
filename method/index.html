@@ -553,7 +553,7 @@ body.v13-active,body.v13-experience{overflow-y:auto!important;overflow-x:hidden!
 #v30home .tree-source{position:absolute!important;height:133%!important;width:auto!important;max-width:none!important;left:50%!important;top:-20.2%!important;transform:translateX(-24.9%)!important}
 #v30home .tree-frame::after{content:"";position:absolute;inset:0 0 0 auto;width:11%;background:#fffefa;z-index:1;pointer-events:none}
 #v30home .tree-frame .hot{z-index:3!important}
-#v47nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:9px;overflow:hidden;border:1px solid #c5dbcb;margin:0 0 20px}
+#v47nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-radius:9px;overflow:hidden;border:1px solid #c5dbcb;margin:0 0 20px}
 #v47nav a{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:55px;background:#edf5ef;border-right:1px solid #c8dacc;text-decoration:none;font-size:12px;color:#41674d}
 #v47nav a:first-child{background:#195e3d;color:#fff}
 #v47nav a:last-child{border:0}
@@ -1604,7 +1604,7 @@ document.getElementById('v30-experience').onclick=()=>{mount.hidden=true;documen
 if(new URLSearchParams(location.search).get('stage')==='household')document.getElementById('v30-experience').click();
 })();</script><script id="v47-home">(function(){
 const main=document.getElementById('v30home');if(!main)return;
-let nav=document.getElementById('v47nav');if(!nav){nav=document.createElement('nav');nav.id='v47nav';nav.setAttribute('aria-label','ことねや式の進捗と自由移動');[['01','理念','/method/'],['02','家計簿','/method/experience/'],['03','解説','/method/experience/?section=3'],['04','会社なら','/method/experience/?section=4'],['05','総括','/method/experience/?section=5']].forEach((x,i)=>{const a=document.createElement('a');a.href=x[2];if(i===0)a.setAttribute('aria-current','step');const b=document.createElement('b');b.textContent=x[0];a.append(b,document.createTextNode(x[1]));nav.append(a)});main.prepend(nav)}
+let nav=document.getElementById('v47nav');if(!nav){nav=document.createElement('nav');nav.id='v47nav';nav.setAttribute('aria-label','ことねや式の進捗と自由移動');[['01','理念','/method/'],['02','家計簿','/method/experience/'],['03','解説・会社なら','/method/experience/?section=3'],['04','総括','/method/experience/?section=5']].forEach((x,i)=>{const a=document.createElement('a');a.href=x[2];if(i===0)a.setAttribute('aria-current','step');const b=document.createElement('b');b.textContent=x[0];a.append(b,document.createTextNode(x[1]));nav.append(a)});main.prepend(nav)}
 const enter=document.getElementById('v30-experience');if(enter){let a=document.createElement('a');a.className='v47-entry';a.href='/method/experience/';a.innerHTML=enter.innerHTML;enter.replaceWith(a)}
 const legacy=document.querySelectorAll('#sales,#app,#sales-return42,#v13-bottom,.k-site-header');legacy.forEach(e=>e.remove());
 const tree=main.querySelector('#v30tree');if(tree&&tree.dataset.selected===undefined)tree.dataset.selected='';
