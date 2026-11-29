@@ -222,7 +222,34 @@ function patch03(){
  }
  bridge.append(grid);
  bridge.append(helpText("では、異なる判断を一つの組織の成果につなげるには、何が必要でしょうか？"));
- section.replaceChildren(eyebrow,title,bridge);
+ const selected=S.decision;
+ const recap=element("details","subtle-detail kt-03-selected-numbers v60-app");
+ recap.style.cssText="margin:8px 0 12px;padding:10px 12px;border:1px solid #bed6c5;border-radius:9px;background:#fff;max-width:100%;min-width:0";
+ const label=element("summary","","");
+ label.style.cssText="display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer;color:#245b41;font-weight:800;font-size:13px";
+ const sign=element("span","","＋");sign.setAttribute("aria-hidden","true");
+ const caption=element("span","","家計簿で選んだ数値を確認");
+ add(label,sign,caption);recap.append(label);
+ recap.addEventListener("toggle",()=>{sign.textContent=recap.open?"−":"＋"});
+ const d=DATA[topic];
+ if(topic==="travel"){
+  add(recap,element("strong","","家族旅行｜費用・資金の仮想結果"));
+  const r=d.results.hold;
+  recap.append(rowData(["確認項目","計画・基準","仮想結果・確認内容"],r.rows));
+  recap.append(helpText("12/12のカード利用25,000円・1/27の口座引落25,000円は同じ費用（重複計上なし）。"));
+ }else if(d.results[selected]&&scenario[topic].diff[selected]){
+  add(recap,element("strong","",d.options[selected].name));
+  const data=d.results[selected],cfg=scenario[topic];
+  const extra=(typeof DISPLAY36!=="undefined"&&DISPLAY36[topic+"-"+selected]?.rows)||[];
+  const rows=(topic==="car"?data.rows.filter(x=>!x[0].includes("燃料費")):data.rows).concat(extra);
+  const entries=rows.map((r,i)=>[r[0],r[1],r[2],cfg.diff[selected][i]||"—"]);
+  recap.append(rowData(["確認項目","予定・基準","仮想結果","差・変化"],entries));
+  if(topic==="car"&&selected!=="hold"){
+   add(recap,element("strong","","参考｜月720kmの燃料費（同条件の試算）"),
+    rowData(["旧車","候補車","差額／月"],[["12,240円","8,160円","4,080円"]]));
+  }
+ }
+ section.replaceChildren(eyebrow,title,recap,bridge);
 }
 function patch(){
  const original=app.querySelector(".one-household:not(.v60-app)");
