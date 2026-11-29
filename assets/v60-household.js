@@ -201,46 +201,28 @@ function drawTravel(host){
 function patch03(){
  const section=app.querySelector(".compact-debrief");
  if(!section||section.dataset.v60)return;
- section.dataset.v60="1";
- const label=section.querySelector(".debrief-section h2");
- if(label&&label.textContent.trim()==="予定と結果")label.textContent="予定と仮想結果";
- section.querySelectorAll("thead th").forEach(x=>{
-  if(x.textContent.trim()==="実績・結果")x.textContent="仮想結果";
- });
  const topic=S.topic;if(!topicNames[topic])return;
- const bridge=element("div","v60-bridge");
- if(topic==="travel"){
-  section.querySelector("h1").textContent="家族旅行、3つの工程で何が分かった？";
-  const ribbon=section.querySelector(".selection-ribbon");
-  if(ribbon){
-   const label=ribbon.querySelector("small"),value=ribbon.querySelector("strong");
-   if(label)label.textContent="家計で進めた内容";
-   if(value)value.textContent="家族旅行｜準備・予約・支払管理";
-  }
-  add(bridge,element("strong","","役割・予約・支払管理を、一つの旅行計画として振り返る"));
-  const review=element("div","v61-travel-summary");
-  const items=[
-   ["STEP 1｜準備","役割を分担","残作業と負担の偏りは確認が必要"],
-   ["STEP 2｜予約・購入","移動手段が未予約と判明","予約番号と購入条件を確認"],
-   ["STEP 3｜費用・資金","費用見込み105,000円","予算超過5,000円と引落日を管理"]
-  ];
-  items.forEach(([title,found,action])=>{
-   const card=element("div","v61-step-card");
-   add(card,element("small","",title),element("strong","",found),helpText(action));
-   review.append(card);
-  });
-  bridge.append(review);
-  bridge.append(helpText("下の表はSTEP3の費用・資金の詳細です。12/12のカード利用と1/27の口座引落は同じ費用で、二重計上しません。"));
-  const first=section.querySelector(".debrief-section h2");if(first)first.textContent="STEP3｜費用と資金の確認";
-  const blocks=[...section.querySelectorAll(".debrief-section")];
-  if(blocks[1]){const p=blocks[1].querySelector("p");if(p)p.textContent="担当の分担を整理し、移動手段の未予約を発見しました。一方、費用見込みは予算10万円に対して10万5,000円で、5,000円超過しています。";}
-  if(blocks[2]){const p=blocks[2].querySelector("p");if(p)p.textContent="準備の分担、予約の確定、費用の計上、実際の引落は別々の確認事項です。カード利用と引落を重複して旅行費に計上してはいけません。";}
-  if(blocks[3]){const p=blocks[3].querySelector("p");if(p)p.textContent="残作業と負担を確認し、予約を確定させ、予算超過5,000円をどう調整するか決めます。あわせて引落日までの資金予定を管理します。";}
- }else{
-  add(bridge,element("strong","","選択前の比較から、選択後の検証へ"),
-   helpText(topic==="education"?"学習の目標・家計の予算枠・家族の負担を一緒に考えます。体験案は継続案と同一期間で比較しません。":"整備・買い替えの費用と資金余力を分けて判断します。点検は判断材料を増やす工程で、整備・購入した結果ではありません。"));
+ section.dataset.v60="1";
+ const eyebrow=section.querySelector(".eyebrow.home-explainer"),title=section.querySelector("h1");
+ if(!eyebrow||!title)return;
+ eyebrow.textContent="03 解説｜判断の違いを考える";
+ title.textContent="同じ数字から、何を判断する？";
+ const views={
+  education:[["学習の成果","無理なく学びを続けられるか"],["家計の余裕","継続できる費用か"],["家族の時間","見守りや送迎の負担をどう考えるか"]],
+  car:[["安全・使いやすさ","安心して使い続けられるか"],["費用","購入・整備・維持費をどう考えるか"],["資金の余裕","必要な貯蓄を残せるか"]],
+  travel:[["家族の役割","準備の負担をどう分けるか"],["旅行の目的","必要な予約や購入をどう判断するか"],["家計の余裕","予算と支払時期をどう管理するか"]]
+ };
+ const bridge=element("div","v60-bridge kt-03-compact");
+ add(bridge,helpText("同じ結果でも、何を大切にするかで判断は変わります。"));
+ const grid=element("div","v61-travel-summary");
+ for(const [head,question] of views[topic]){
+  const card=element("div","v61-step-card");
+  add(card,element("strong","",head),helpText(question));
+  grid.append(card);
  }
- const ribbon=section.querySelector(".selection-ribbon");if(ribbon)ribbon.after(bridge);else section.querySelector("h1")?.after(bridge);
+ bridge.append(grid);
+ bridge.append(helpText("では、異なる判断を一つの組織の成果につなげるには、何が必要でしょうか？"));
+ section.replaceChildren(eyebrow,title,bridge);
 }
 function patch(){
  const original=app.querySelector(".one-household:not(.v60-app)");
