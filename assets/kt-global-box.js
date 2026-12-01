@@ -24,6 +24,11 @@ function mark(control,on){
  let span=control.querySelector(":scope > .kt-global-mark");
  if(!span){span=document.createElement("span");span.className="kt-global-mark";span.setAttribute("aria-hidden","true");control.append(span)}
  const value=on?"−":"＋";if(span.textContent!==value)span.textContent=value;
+ // The final three disclosures retain the one common mark, not legacy marks.
+ if(control.matches("#app .final-tree details.v50-change > summary")){
+   for(const n of [...control.children]){if(n===span||n.matches(".v50-number,.v50-summary-text"))continue;if(n.matches(".kt-global-mark,.v50-chevron")||/^[＋+−－\-⌄▾▸]$/.test(n.textContent.trim()))n.remove()}
+   for(const n of [...control.querySelectorAll(".v50-summary-text span")])if(/^[＋+−－\-⌄▾▸]$/.test(n.textContent.trim()))n.remove();
+ }
 }
 function caseTarget(control){
  if(!control)return null;let id=control.getAttribute("aria-controls");

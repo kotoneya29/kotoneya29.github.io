@@ -7,3 +7,7 @@ html body details>summary.kt-global-toggle::before,html body details>summary.kt-
 html body .kt-global-toggle>.kt-global-mark{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 28px!important;width:28px!important;height:28px!important;min-width:28px!important;margin-left:auto!important;border:1px solid #b8d3c0!important;border-radius:5px!important;background:#fff!important;color:#175d3c!important;font:800 21px/1 Arial,sans-serif!important;visibility:visible!important;opacity:1!important;position:static!important;text-decoration:none!important}
 html body #v60-household .kt-global-existing{display:block!important;visibility:visible!important;opacity:1!important;font:800 20px/1.25 Arial,sans-serif!important;color:#175d3c!important;min-height:27px!important}
 @media(max-width:800px){html body #sales-cases .rc15-choicebar button.kt-global-toggle{padding:7px 5px!important;min-width:0!important}html body .kt-global-toggle>.kt-global-mark{flex-basis:25px!important;width:25px!important;height:25px!important;min-width:25px!important;font-size:19px!important}}
+
+/* Final summary: exactly one disclosure marker. */
+html body #app .final-tree details.v50-change>summary::before,html body #app .final-tree details.v50-change>summary::after{content:none!important;display:none!important}
+html body #app .final-tree details.v50-change>summary>.kt-global-mark~.kt-global-mark{display:none!important}
