@@ -729,7 +729,68 @@ a.button:focus-visible,.wordmark:focus-visible{outline:3px solid #218c50;outline
  #method .section-accent{margin-bottom:6px!important}
  #method .method-mobile-explanation:not([hidden]){padding:8px 10px!important;margin-top:5px!important}
 }
-</style><style id="kt-top-comics-mascot">.k-site-header .k-header-nav>a[href="/comics/"]::before{background-image:url("/assets/koto-portrait-from-master.png")}</style></head>
+</style><style id="kt-top-comics-mascot">.k-site-header .k-header-nav>a[href="/comics/"]::before{background-image:url("/assets/koto-portrait-from-master.png")}</style><link rel="stylesheet" href="/assets/kt-global-box.css"><script defer src="/assets/kt-global-box.js"></script><style id="kt-profile29-style">
+@font-face{font-family:"KT Profile Sign";src:url("/assets/kt-profile-sign.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+#about .kt-profile29{margin-top:24px;padding:0 0 20px;min-width:0;background:#fff;border:1px solid #dce7d7;border-radius:18px;overflow:hidden;color:#33463b;text-align:left}
+#about .kt-profile29>h3{margin:0;padding:14px 22px;background:#366e4f;color:#fff;font-size:clamp(1.05rem,1.5vw,1.22rem);font-weight:850;line-height:1.5}
+#about .kt-profile29-body{padding:19px 22px 0}
+#about .kt-profile29-lead{font-size:clamp(1rem,1.7vw,1.2rem);font-weight:850;color:#24513a;line-height:1.55;margin:0 0 12px;text-align:center}
+#about .kt-profile29-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:0;padding:0;list-style:none}
+#about .kt-profile29-grid li{display:flex;align-items:center;gap:10px;border:1px solid #dce7d7;border-radius:12px;background:#f7faf5;min-width:0;padding:12px}
+#about .kt-profile29-grid svg{width:31px;height:31px;flex:0 0 31px;color:#366e4f;display:block}
+#about .kt-profile29-grid strong{display:block;color:#24513a;font-size:.91rem;line-height:1.45;overflow-wrap:anywhere}
+#about .kt-profile29-grid small{display:block;color:#596d60;font-size:.76rem;line-height:1.5;margin-top:2px;overflow-wrap:anywhere}
+#about .kt-profile29-summary{margin:16px 0 0;padding-top:13px;border-top:1px solid #dce7d7;text-align:center;color:#33463b;font-size:.93rem;line-height:1.8}
+#about .kt-profile29-summary strong{color:#24513a}
+@media(max-width:800px){#about .kt-profile29-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#about .kt-profile29-body{padding:15px 16px 0}#about .kt-profile29>h3{padding:13px 16px}}
+@media(max-width:440px){#about .kt-profile29{margin-top:16px;padding-bottom:15px}#about .kt-profile29-grid{gap:7px}#about .kt-profile29-grid li{flex-direction:column;align-items:flex-start;gap:5px;padding:9px}#about .kt-profile29-grid svg{width:27px;height:27px;flex:0 0 27px}#about .kt-profile29-grid strong{font-size:.86rem}#about .kt-profile29-grid small{font-size:.72rem}#about .kt-profile29-summary{font-size:.86rem;text-align:left}}
+
+/* V28: centered, compact Japanese signboard profile, scoped to this block only. */
+#about .kt-profile29>h3{text-align:center;letter-spacing:.025em}
+#about .kt-profile29-lead{text-align:center;margin:0 auto 15px}
+#about .kt-profile29-grid{gap:12px;align-items:stretch}
+#about .kt-profile29-grid li{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:28px 1fr;justify-items:center;align-items:start;gap:8px;text-align:center;padding:12px 11px;background:#fff;border-color:#dce7d7}
+#about .kt-profile29-grid li>div{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;width:100%;min-width:0;height:100%}
+#about .kt-profile29-grid svg{width:28px;height:28px;margin:0 auto;color:#366e4f}
+#about .kt-profile29-grid strong{box-sizing:border-box;width:100%;min-height:57px;padding:7px 4px;border:4px double #56765d;border-radius:3px;background:#f9f7ef;color:#20382a;text-align:center;font-family:"KT Profile Sign","Reggae One","Noto Sans JP",sans-serif;font-size:clamp(1.38rem,2.15vw,1.94rem);font-weight:400;letter-spacing:.055em;line-height:1.35;display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow-wrap:normal}
+#about .kt-profile29-grid small{display:flex;justify-content:center;align-items:center;min-height:2.7em;max-width:100%;margin:7px auto 0;text-align:center;color:#42564a;font-size:.83rem;line-height:1.45;overflow-wrap:anywhere}
+#about .kt-profile29-summary{text-align:center;line-height:1.8;margin-top:15px;padding-top:12px}
+@media(max-width:800px){#about .kt-profile29-grid{gap:9px}#about .kt-profile29-grid strong{font-size:clamp(1.22rem,3.2vw,1.7rem)}}
+@media(max-width:440px){#about .kt-profile29-body{padding:14px 10px 0}#about .kt-profile29-grid{gap:8px}#about .kt-profile29-grid li{padding:8px 6px;grid-template-rows:24px 1fr;gap:6px}#about .kt-profile29-grid svg{width:24px;height:24px}#about .kt-profile29-grid strong{min-height:46px;font-size:clamp(.98rem,4.9vw,1.32rem);letter-spacing:0;padding:5px 2px}#about .kt-profile29-grid small{font-size:.74rem;min-height:2.9em;margin-top:5px}#about .kt-profile29-summary{text-align:center}#about .kt-profile29-break{display:none}}
+
+
+/* V29: correct the paragraph's actual containing box, not only text-align. */
+#about .kt-profile29 .kt-profile29-summary{
+ box-sizing:border-box!important;width:100%!important;max-width:none!important;
+ margin:18px auto 0!important;padding:17px 8px 2px!important;
+ border-top:1px solid #dce7d7;text-align:center!important;
+ font-size:clamp(1rem,1.3vw,1.16rem)!important;font-weight:500;line-height:1.8!important;color:#33463b;
+}
+#about .kt-profile29 .kt-profile29-summary strong{font-size:1.08em;font-weight:850;color:#24513a}
+#about .kt-profile29 .kt-profile29-lead{max-width:none!important;width:100%;margin:0 auto 15px!important;text-align:center!important;font-size:clamp(1.08rem,1.65vw,1.3rem)}
+/* Reference: dense, full black lettering; the words, not the ornamental frame, dominate. */
+#about .kt-profile29-grid strong{
+ border:1px solid #d7d3c6;border-radius:3px;background:#f5f2e7;color:#191b17;
+ font-family:"HG江戸文字勘亭流","HGP江戸文字勘亭流","HGS江戸文字勘亭流","DF勘亭流","ＤＦ勘亭流","KT Profile Sign","Reggae One",sans-serif;
+ font-size:clamp(1.8rem,2.8vw,2.55rem);font-weight:400;line-height:1.22;letter-spacing:-.045em;
+ -webkit-text-stroke:.025em currentColor;min-height:67px;padding:7px 3px;box-shadow:none;
+}
+#about .kt-profile29-grid small{font-size:clamp(.86rem,1.05vw,.98rem);line-height:1.55;min-height:2.5em;color:#33463b}
+#about .kt-profile29-grid li{padding:11px 10px;gap:7px}
+@media(max-width:800px){
+ #about .kt-profile29-grid strong{font-size:clamp(1.55rem,3.7vw,2.05rem);min-height:59px}
+}
+@media(max-width:440px){
+ #about .kt-profile29-grid li{padding:8px 6px;gap:6px}
+ #about .kt-profile29-grid strong{font-size:clamp(1rem,5.6vw,1.35rem);min-height:46px;letter-spacing:-.04em}
+ #about .kt-profile29-grid small{font-size:.8rem;min-height:3.1em}
+ #about .kt-profile29 .kt-profile29-summary{font-size:.95rem!important;padding:13px 3px 0!important}
+ #about .kt-profile29 .kt-profile29-summary strong{font-size:1.02em}
+ #about .kt-profile29-break{display:none}
+}
+
+</style>
+</head>
 <body>
 <header class="k-site-header"><div class="k-header-inner"><a class="k-header-brand" href="#top" aria-label="ことねやのトップへ戻る"><span class="k-header-brand-label">こと・ね・や</span><span>TOPへ</span></a><nav class="k-header-nav" aria-label="メインメニュー"><a href="/comics/">4コマ</a><a href="#stamps">LINEスタンプ</a><a href="#method">ことねや式とは</a><a href="#news">NEWS</a><a href="#about">ことねやの思い</a><a href="#contact-teaser">お問い合わせ</a><a class="k-header-shop" href="https://store.line.me/stickershop/author/6718846/ja" target="_blank" rel="noopener noreferrer"><img src="/assets/brand-line.svg" alt="" aria-hidden="true"><span>LINEショップ ↗</span></a></nav></div></header>
 <main id="top">
@@ -841,6 +902,14 @@ a.button:focus-visible,.wordmark:focus-visible{outline:3px solid #218c50;outline
       </div>
     </div>
     
+    <section class="kt-profile29" aria-labelledby="kt-profile29-title" id="creator-profile">
+      <h3 id="kt-profile29-title">ことねやをつくる人｜簡易プロフィール</h3>
+      <div class="kt-profile29-body">
+        <p class="kt-profile29-lead">現場を知り、数字で考え、仕組みをつくる。</p>
+        <ul class="kt-profile29-grid" aria-label="これまでの実務経験"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12l4-4 5 4 4-3 5 4-5 6-5-3-3 2-5-6zM3 12l-1-3 4-4 3 3M21 13l1-4-4-4-3 4"/></svg><div><strong>営業</strong><small>専門商社の国内営業</small></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7h14M5 17h14"/></svg><div><strong>海外事業</strong><small>海外拠点の立ち上げ</small></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4V8l6 5V3h6v18zM6 18h2m4 0h2m4 0h1"/></svg><div><strong>企画・製造</strong><small>海外販促品メーカー統括</small></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="3" width="8" height="5" rx="1"/><rect x="2" y="16" width="8" height="5" rx="1"/><rect x="14" y="16" width="8" height="5" rx="1"/><path d="M12 8v4M6 16v-4h12v4"/></svg><div><strong>事業開発</strong><small>BtoBマッチング・海外営業</small></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><rect x="8" y="5" width="8" height="4" rx="1"/><path d="M8 13h2m4 0h2m-8 4h2m4 0h2"/></svg><div><strong>経営管理</strong><small>原価・予算管理部門統括</small></div></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 14l10-4 10 4-3 6H5zM6 12V6h12v6M12 6V2M2 22c3 1 4 1 7 0 3 1 4 1 7 0 3 1 4 1 6 0"/></svg><div><strong>海外調達</strong><small>原材料の買い付け・輸入</small></div></li></ul>
+        <p class="kt-profile29-summary">営業・製造・管理、それぞれの立場で得た経験を、<br class="kt-profile29-break"><strong>数字を次の行動につなげる仕組みづくり</strong>に活かします。</p>
+      </div>
+    </section>
   </div>
 </section>
 <section class="section section-tint" id="contact-teaser">

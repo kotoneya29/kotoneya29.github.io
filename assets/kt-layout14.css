@@ -1,0 +1,33 @@
+
+/* Final-only overrides. V13 layout script is not loaded. */
+#app .final-tree.v50-ready .concept-tree.k14-final{display:block!important;width:100%!important;max-width:none!important;min-width:0!important}
+#app .final-tree.v50-ready .k14-final>.v50-grid{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:clamp(8px,1.5vw,18px)!important;align-items:start!important;width:100%!important}
+#app .final-tree.v50-ready .k14-final .v50-image{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;min-width:0!important;width:100%!important;max-width:none!important;gap:6px!important}
+#app .final-tree.v50-ready .k14-final .v50-image>.concept-tree-graphic{display:block!important;width:100%!important;max-width:470px!important;aspect-ratio:420/460!important;height:auto!important;min-height:0!important;margin:0 auto!important;flex:none!important;position:relative!important}
+#app .final-tree.v50-ready .k14-final .k14-under-tree{display:block!important;width:100%!important;max-width:none!important;min-width:0!important;flex:none!important;margin:0!important;padding:0!important}
+#app .final-tree.v50-ready .k14-final .k14-under-tree .concept-tree-tabs{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+#app .final-tree.v50-ready .k14-final .concept-tree-tabs [data-tree-part]{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;min-width:0!important;width:100%!important;height:auto!important;min-height:52px!important;margin:0!important;padding:5px 2px!important;white-space:normal!important;line-height:1.3!important}
+#app .final-tree.v50-ready .k14-final .k14-tree-mark{display:block!important;font-size:18px!important;font-weight:800;line-height:1.1;margin-top:2px;color:#265d45}
+#app .final-tree.v50-ready .k14-final .concept-tree-explain{display:block!important;max-width:none!important;width:100%!important;margin:5px 0 0!important;min-width:0!important;height:auto!important;overflow:visible!important}
+#app .final-tree.v50-ready .k14-final .concept-tree-explain [hidden]{display:none!important}
+#app .final-tree.v50-ready .k14-final .v50-method{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;width:100%!important;max-width:none!important;min-width:0!important;gap:7px!important;padding:clamp(7px,1vw,14px)!important}
+#app .final-tree.v50-ready .k14-final .v50-method .v50-pdca{width:100%!important;max-width:none!important;margin:4px 0 0!important;padding:8px 0 0!important}
+#app .final-tree.v50-ready .k14-final .v50-pdca-heading{display:block!important;font-size:clamp(12px,1.2vw,17px)!important;line-height:1.4!important}
+#app .final-tree.v50-ready .k14-final .v50-pdca-heading span{display:block!important;font-size:11px!important}
+#app .final-tree.v50-ready .k14-final .k12-pdca-cycle{grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr)!important;grid-template-rows:auto 27px auto!important;gap:3px!important;margin:4px 0!important;padding:3px!important;width:100%!important}
+#app .final-tree.v50-ready .k14-final .k12-pdca-card{min-height:0!important;padding:4px 2px!important;gap:1px!important}
+#app .final-tree.v50-ready .k14-final .k12-pdca-card b{font-size:17px!important;line-height:1.1}
+#app .final-tree.v50-ready .k14-final .k12-pdca-card strong{font-size:clamp(11px,1.1vw,15px)!important}
+#app .final-tree.v50-ready .k14-final .k12-pdca-card small{font-size:10px!important}
+#app .final-tree.v50-ready .k14-final .k12-loop-center{font-size:11px!important}
+#app .final-tree.v50-ready .k14-final .v50-change>summary{min-height:43px!important;padding:6px!important;gap:5px!important}
+#app .final-tree.v50-ready .k14-final .v50-summary-text strong{font-size:clamp(12px,1.2vw,18px)!important;overflow-wrap:anywhere}
+#app .final-tree.v50-ready .k14-final .k12-diagram-body{padding:5px!important;min-width:0!important}
+#app .final-tree.v50-ready .k14-final .k12-symbols span{font-size:clamp(11px,1.1vw,15px)!important}
+@media(max-width:600px){#app .final-tree.v50-ready .concept-tree.k14-final>.v50-grid{grid-template-columns:minmax(0,1fr)!important;gap:10px!important}#app .final-tree.v50-ready .k14-final .v50-image>.concept-tree-graphic{max-width:360px!important}#app .final-tree.v50-ready .k14-final .v50-method{padding:8px!important}#app .final-tree.v50-ready .k14-final .v50-summary-text strong{font-size:14px!important}}
+
+#app .k14-final .concept-tree-tabs button,#app .k14-final details.v50-change>summary,#app .k11-choice{scroll-margin-top:110px;scroll-margin-bottom:115px}
+
+#app .final-tree.v50-ready .concept-tree.k14-final>.v50-grid>.v50-image,#app .final-tree.v50-ready .concept-tree.k14-final>.v50-grid>.v50-method{grid-column:auto!important;grid-row:auto!important;min-width:0!important}
+
+#app .k19-pdca{width:100%;height:auto;display:block;max-width:100%}#app .v50-cycle[data-k19-pdca]{display:block!important;min-height:0!important;height:auto!important;position:relative!important}

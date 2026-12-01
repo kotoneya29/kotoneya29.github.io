@@ -1,0 +1,37 @@
+
+/* Only the 02→03 handoff and 03 explanation, not TOP/cases/final. */
+#app .ke9-section{margin:12px 0;padding:clamp(10px,1.8vw,22px);border:1px solid #c1d7c5;background:#f7faf6;border-radius:10px;min-width:0}
+#app .ke9-section h2{margin:0 0 10px;font-size:clamp(16px,2.2vw,23px);color:#24583b;line-height:1.35}
+#app .ke9-grid{display:grid;gap:clamp(5px,1.3vw,15px)}
+#app .ke9-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+#app .ke9-tile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;min-width:0;background:#fff;border:1px solid #d1e1d4;border-radius:9px;padding:clamp(6px,1.3vw,15px);justify-content:flex-start}
+#app .ke9-picture{width:100%;max-width:150px;margin-inline:auto}
+#app .ke9-picture svg{width:100%;height:clamp(49px,10vw,115px);display:block}
+#app .ke9-tile strong{font-size:clamp(12px,1.6vw,18px);line-height:1.4;color:#41634f}
+#app .ke9-value{font-size:clamp(14px,2vw,22px);font-weight:800;line-height:1.4;color:#24583b;overflow-wrap:anywhere}
+#app .ke9-question,#app .ke9-next{padding:12px;margin:10px 0 0;text-align:center;color:#24583b;background:#e8f2e9;border-radius:8px;font-size:clamp(15px,2vw,21px);font-weight:800}
+#app .ke9-next small{display:block;font-size:13px;font-weight:500}
+#app .ke9-transfer{display:grid;grid-template-columns:minmax(0,1fr) 38px minmax(0,1fr);align-items:center;gap:7px;margin:10px 0}
+#app .ke9-transfer .ke9-tile{background:#f5faf5}
+#app .ke9-arrow{font-size:30px;font-weight:800;color:#648677;text-align:center}
+#app .ke9-chips{display:flex;flex-wrap:wrap;gap:7px}
+#app .ke9-chips span{padding:8px 12px;border:1px solid #c6dccb;border-radius:6px;background:white;color:#24583b;font-size:clamp(13px,1.7vw,17px);font-weight:700}
+#app .ke9-supplement{border:1px solid #c9dccc;background:#fff;border-radius:8px;padding:10px;margin:9px 0}
+#app .ke9-supplement summary{font-size:clamp(14px,1.7vw,18px);font-weight:800;color:#24583b;cursor:pointer}
+#app .ke9-supplement p{font-size:clamp(13px,1.55vw,16px);line-height:1.6;margin:8px 0}
+#app .ke9-takeaway{padding:13px;background:#e8f2e9;color:#24583b;border-radius:8px;font-size:clamp(15px,2vw,20px)}
+#app .ke9-common{display:grid;grid-template-columns:minmax(65px,130px) minmax(0,1fr);gap:6px 12px;align-items:center}
+#app .ke9-common>.ke9-picture{grid-row:1 / span 2}
+#app .ke9-common h2,#app .ke9-common .story-common{grid-column:2;text-align:left;margin:0}
+#app .ke9-common .story-common p{margin:4px 0}
+#app .ke9-cash-timeline{margin:10px 0;background:#f7faf6;padding:10px;border-radius:8px;border:1px solid #c9dccc}
+#app .ke9-time-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:4px;margin:5px 0}
+#app .ke9-time-row span{padding:clamp(5px,1.1vw,12px);text-align:center;font-size:clamp(12px,1.5vw,17px);font-weight:750;overflow-wrap:anywhere}
+#app .ke9-time-head span{background:#dceadf;color:#24583b}
+#app .ke9-time-early{background:#f5e8dc;color:#775329}
+#app .ke9-time-later{background:#e5f1e7;color:#24583b}
+#app .ke9-note{font-size:13px;line-height:1.5}
+#app .company-lean .method-business-compare .tablewrap,#app .compact-debrief .kt-03-selected-numbers .v60-scroll{width:100%!important;max-width:none!important}
+#app .company-lean .method-business-compare table,#app .compact-debrief .kt-03-selected-numbers table{width:100%!important;font-size:clamp(13px,1.45vw,18px)!important;line-height:1.5}
+#app .company-lean .method-business-compare td,#app .company-lean .method-business-compare th,#app .compact-debrief .kt-03-selected-numbers td,#app .compact-debrief .kt-03-selected-numbers th{padding:clamp(7px,1.1vw,14px)!important;font-size:inherit!important}
+@media(max-width:600px){#app .ke9-tile{padding:6px 3px}#app .ke9-picture svg{height:clamp(43px,15vw,70px)}#app .ke9-value{font-size:14px}#app .ke9-common{grid-template-columns:65px minmax(0,1fr)}#app .ke9-transfer{grid-template-columns:minmax(0,1fr) 26px minmax(0,1fr)}#app .ke9-arrow{font-size:24px}}
