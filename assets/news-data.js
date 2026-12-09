@@ -4,6 +4,7 @@
 // イベントの予定がない間はイベント記事を追加しない。
 // 記事公開前に画像・リンク・個人名の有無を確認してください。
 window.KOTONEYA_NEWS = [
+  {"id":"2026-12-09-comic-010","date":"2026-12-09","category":"4コマ更新","published":true,"title":"第10話「小さな習慣が、大きな差？」を公開しました","summary":"1日10分。続けて記録すると、変化が見えてくる。","body":["1日10分。続けて記録すると、変化が見えてくる。"],"links":[{"label":"第10話をHPで読む","url":"https://kotoneya29.github.io/comics/010/"},{"label":"Xの投稿を見る","url":"https://x.com/kotoneya29/status/2130588285357396263"}]},
   {"id":"2026-12-02-comic-009","date":"2026-12-02","category":"4コマ更新","published":true,"title":"第9話「平均って、みんな同じ？」を公開しました","summary":"平均が同じでも、中身は違う。ばらつきにも目を向けよう！","body":["平均が同じでも、中身は違う。ばらつきにも目を向けよう！"],"links":[{"label":"第9話をHPで読む","url":"https://kotoneya29.github.io/comics/009/"},{"label":"Xの投稿を見る","url":"https://x.com/kotoneya29/status/2128051563440779295"}]},
   { id:"2026-11-25-comic-008", date:"2026-11-25", category:"4コマ更新", published:true,
     title:"第8話「せっかく買ったんだから？」を公開しました", summary:"高かった靴を無理して履き続ける？ 過去の出費ではなく、これからの快適さで選び直そう。",
