@@ -5,6 +5,8 @@
 一覧の基準は第7話のカード寸法・切り抜き、個別ページの枠組みは第7話。`comics/templates/` は main の
 `0fafc31` にある第7話個別ページの構成・CSS・ヘッダー・CTAをもとに作成した。
 現在の公開サイトとの実表示照合は、必ず更新のたびに行う。
+共通ナビは第10話の現行 `kt-ready-header` と `kt-ready-nav.css` に同期済み。
+更新時は直前話を変更前のデータで再生成し、公開元HTMLとの完全一致を確認してから次話を生成する。
 このテンプレートはビルドシステムの導入ではなく、既存の静的HTMLを生成する更新用ツール。
 公開方法は引き続き main のルートから GitHub Pages。新しい公開サービスを使わない。
 
@@ -86,6 +88,7 @@ python scripts/render-comic.py comics/metadata/008.json --output /workspace/work
 6. `sitemap.xml` に当話のcanonicalを一度だけ追加する。
 7. TOPの最新話導線やNEWSがある場合だけ、既存の方式で更新する。
    既に登録済みのNEWSを重複追加しない。公開日は確定日だけを使う。
+   NEWSデータ更新時はTOPとNEWSページの `news-data.js?v=...` も同じ新しい版へ更新し、キャッシュを更新する。
 
 ## 4. 公開前の表示確認
 
