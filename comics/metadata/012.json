@@ -1,0 +1,28 @@
+{
+  "episode": 12,
+  "title": "余った予算、使わなきゃ？",
+  "date_published": "2026-12-23",
+  "post_url": "https://x.com/kotoneya29/status/2135661715605881267",
+  "tagline": "予算は、目的を達成するための道具。",
+  "summary": "予算を使い切ることが目的になってない？ 大切なのは、予算で何を実現できたか。",
+  "explanation": "予算が余ったからといって、無理に使い切る必要はありません。今必要なものか、当初の目的を達成するために役立つかを確かめ、必要なものに必要な分だけ使おう。予算と実績を振り返ると、次の予算作りや判断にもつながります。",
+  "tags": [
+    "予算",
+    "目的",
+    "費用対効果"
+  ],
+  "thumbnail_index": 0,
+  "artwork_verified": true,
+  "images": [
+    {
+      "file": "assets/comics/012.png",
+      "source": "user-upload",
+      "original_filename": "ことねや_週刊4コマ_第012話_20261223.png",
+      "sha256": "37899af26fac03dccfbc853d0d8e9ab734b2b9fb7f94e1c5c4f0bc6ddedd8c24",
+      "width": 1122,
+      "height": 1402
+    }
+  ],
+  "is_latest": true,
+  "date_source": "X投稿IDのタイムスタンプ: 2026-12-23T18:00:06.333+09:00"
+}
